@@ -1,0 +1,1 @@
+{"description":"One line: a pack of instant noodles Yelp-reviews the human boiling it at 2:07 a.m.","license":"MIT","name":"instant-noodles-yelp-review","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
